@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-canvas: #020508;
+  --color-surface: #0A111A;
+  --color-surface-elevated: #101A27;
+  --color-hairline: #1B2A3D;
+  --color-ink: #F0F6FC;
+  --color-muted: #8FA6BC;
+  --color-ice: #56CCF2;
+  --color-ice-hover: #7ED8F7;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ice);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle halftone/scanline surface texture echoing the Perreo Season cover art */
+.ep-scanlines {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(86, 204, 242, 0.03) 0px,
+    rgba(86, 204, 242, 0.03) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}

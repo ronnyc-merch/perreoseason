@@ -1,0 +1,6 @@
+{
+  "name": "Casa Bruma — Tienda de Merch de Artista",
+  "description": "Tienda editorial de merch de artista independiente: prendas en algodón pesado, láminas numeradas y accesorios serigrafiados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
