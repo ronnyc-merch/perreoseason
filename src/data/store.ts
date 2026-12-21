@@ -6,7 +6,12 @@ import type { Product, ProductCategory, StoreConfig } from '../types/store';
  * envíos y redes sociales, actualizamos solo este archivo.
  */
 
-export const COVER_ART_PATH = '/assets/aistudio/IMG_8751_6a7f216b.jpeg';
+const BASE_URL = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const assetUrl = (filename: string) => `${BASE_URL}assets/aistudio/${filename}`;
+
+export const COVER_ART_PATH = assetUrl('IMG_8751_6a7f216b.jpeg');
 
 export const STORE_CATEGORIES: ProductCategory[] = [
   'Todas',
@@ -97,24 +102,24 @@ export const STORE_PRODUCTS: Product[] = [
     category: 'Camisas',
     edition: 'Drop 01 · Oversized',
     price: 35,
-    image: '/assets/aistudio/B8AFB4EB-E74C-4862-8E98-87A3500292C8_afd36c95.jpeg',
+    image: assetUrl('B8AFB4EB-E74C-4862-8E98-87A3500292C8_afd36c95.jpeg'),
     imageAlt:
       'Camisa negra oversized Perreo Season frente: gráfico Open Till The Sun Comes Up en blanco y azul claro',
     images: [
       {
-        src: '/assets/aistudio/B8AFB4EB-E74C-4862-8E98-87A3500292C8_afd36c95.jpeg',
+        src: assetUrl('B8AFB4EB-E74C-4862-8E98-87A3500292C8_afd36c95.jpeg'),
         alt: 'Camisa Perreo Season negra vista frontal: Open Till The Sun Comes Up con sol azul claro',
         label: 'Frente',
         fit: 'cover',
       },
       {
-        src: '/assets/aistudio/25BF5B7C-34A9-4416-8C62-A5D471749A38_5bd65831.jpeg',
+        src: assetUrl('25BF5B7C-34A9-4416-8C62-A5D471749A38_5bd65831.jpeg'),
         alt: 'Camisa Perreo Season negra espalda: 2Night We Don’t Go Home, código QR azul claro y tracklist del EP',
         label: 'Espalda',
         fit: 'cover',
       },
       {
-        src: '/assets/aistudio/42EDEC91-CA1D-4959-98A0-7A43FA5B9C2B_3f20a668.jpeg',
+        src: assetUrl('42EDEC91-CA1D-4959-98A0-7A43FA5B9C2B_3f20a668.jpeg'),
         alt: 'Camisa Perreo Season negra en modelo: vista completa de frente y espalda',
         label: 'En modelo',
         fit: 'contain',
@@ -146,24 +151,24 @@ export const STORE_PRODUCTS: Product[] = [
     category: 'Camisas',
     edition: 'Drop 01 · Oversized',
     price: 35,
-    image: '/assets/aistudio/EB39D7D5-8E50-410B-BFF9-2FAFF84851AD_389d7f9f.jpeg',
+    image: assetUrl('EB39D7D5-8E50-410B-BFF9-2FAFF84851AD_389d7f9f.jpeg'),
     imageAlt:
       'Camisa blanca oversized Perreo Season frente: gráfico Open Till The Sun Comes Up en negro y azul claro',
     images: [
       {
-        src: '/assets/aistudio/EB39D7D5-8E50-410B-BFF9-2FAFF84851AD_389d7f9f.jpeg',
+        src: assetUrl('EB39D7D5-8E50-410B-BFF9-2FAFF84851AD_389d7f9f.jpeg'),
         alt: 'Camisa Perreo Season blanca vista frontal: Open Till The Sun Comes Up con sol azul claro',
         label: 'Frente',
         fit: 'cover',
       },
       {
-        src: '/assets/aistudio/7B9111C8-950C-4943-A1DA-518D0F46FF06_309fb29f.jpeg',
+        src: assetUrl('7B9111C8-950C-4943-A1DA-518D0F46FF06_309fb29f.jpeg'),
         alt: 'Camisa Perreo Season blanca espalda: 2Night We Don’t Go Home, código QR azul claro y tracklist del EP',
         label: 'Espalda',
         fit: 'cover',
       },
       {
-        src: '/assets/aistudio/269EE6E2-BA7E-494F-9362-D47E113A5538_2f5cbc75.jpeg',
+        src: assetUrl('269EE6E2-BA7E-494F-9362-D47E113A5538_2f5cbc75.jpeg'),
         alt: 'Camisa Perreo Season blanca en modelo: vista completa de frente y espalda',
         label: 'En modelo',
         fit: 'contain',
